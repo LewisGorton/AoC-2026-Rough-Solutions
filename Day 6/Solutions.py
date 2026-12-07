@@ -1,7 +1,5 @@
 import pandas as pd
 import numpy as np
-import sympy as sp
-from sympy import symbols, Abs, Eq, solve, fraction
 
 df = pd.read_excel("inputs.xlsx")
 df = df.to_numpy()
